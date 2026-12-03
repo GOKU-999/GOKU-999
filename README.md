@@ -6,10 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+GOKU-999+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+Technology+%26+Innovation;Learn.+Experiment.+Create.+Grow."/>
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=GOKU-999&style=for-the-badge&color=512DA8&label=PROFILE+VIEWS"/>
-
 </div>
 
 ---
@@ -63,35 +59,7 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=GITHUB+STATISTICS;MY+GITHUB+OVERVIEW"/>
-
-<br/>
-
-<a href="https://github.com/GOKU-999">
-<img src="https://img.shields.io/github/followers/GOKU-999?style=for-the-badge&logo=github&label=Followers&color=512DA8"/>
-</a>
-
-<a href="https://github.com/GOKU-999?tab=repositories">
-<img src="https://img.shields.io/badge/Repositories-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<a href="https://github.com/GOKU-999">
-<img src="https://img.shields.io/github/stars/GOKU-999?style=for-the-badge&logo=github&label=Total%20Stars&color=8A2BE2"/>
-</a>
-
-<br/><br/>
-
-<a href="https://github.com/GOKU-999">
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GOKU-999&theme=github_dark" width="95%"/>
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=LET'S+CONNECT;FIND+ME+ONLINE;STAY+CONNECTED"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=LET'S+CONNECT;GET+IN+TOUCH;STAY+CONNECTED"/>
 
 <br/><br/>
 
@@ -99,13 +67,11 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 <img src="https://img.shields.io/badge/GitHub-GOKU--999-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<a href="mailto:YOUR_EMAIL_ADDRESS">
+<img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="YOUR_PORTFOLIO_URL">
-<img src="https://img.shields.io/badge/Portfolio-Visit-512DA8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
+<br/><br/>
 
 </div>
 
