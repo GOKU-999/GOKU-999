@@ -2,55 +2,64 @@
 
 ### Welcome to My GitHub Profile!
 
-I'm a Computer Science & Engineering student with an interest in technology, innovation, and software development.
+I'm a Computer Science & Engineering student passionate about technology, innovation, and exploring new ideas.
 
-I enjoy exploring new ideas, working on personal projects, learning new things, and discovering creative ways to solve problems.
+I enjoy working on projects, experimenting with different concepts, and continuously learning through practical experiences.
 
 ---
 
-## 🚀 About Me
+## 🙋 About Me
 
 - 🎓 Computer Science & Engineering Student
+- 🌱 Always learning and exploring new things
 - 💡 Interested in technology and innovation
-- 🔍 Always curious to explore new ideas
-- 🛠️ Enjoy building and experimenting with projects
-- 📚 Believe in continuous learning and improvement
+- 🚀 Enjoy creating and experimenting with projects
+- 🔍 Curious about solving real-world problems
 
 ---
 
 ## 📂 My Projects
 
-Welcome to my collection of projects, experiments, and learning experiences.
+Here are some of my repositories:
 
-Feel free to explore my repositories and follow my journey.
+| Project | Repository |
+|---|---|
+| DOCX | [View Repository](https://github.com/GOKU-999/DOCX) |
+| AI-NIDS | [View Repository](https://github.com/GOKU-999/AI-NIDS) |
+| C-WORLD-OF-PRATIK | [View Repository](https://github.com/GOKU-999/C-WORLD-OF-PRATIK) |
+| FLOW-OF-PYTHON-BY-PRATIK | [View Repository](https://github.com/GOKU-999/FLOW-OF-PYTHON-BY-PRATIK) |
+| Hospital-Management-System | [View Repository](https://github.com/GOKU-999/Hospital-Management-System) |
+| ig-reel-tracker-goku | [View Repository](https://github.com/GOKU-999/ig-reel-tracker-goku) |
+| DOCUBOT-BY-PRATIK | [View Repository](https://github.com/GOKU-999/DOCUBOT-BY-PRATIK) |
+| group-chat | [View Repository](https://github.com/GOKU-999/group-chat) |
 
 ---
-
 
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="165" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GOKU-999&show_icons=true&theme=tokyonight&hide_border=true" />
 
-<img src="./profile/top-langs.svg" height="165" />
+<img height="165" src="https://streak-stats.demolab.com?user=GOKU-999&theme=tokyonight&hide_border=true" />
 
 </div>
-
 
 ---
 
 ## 🌐 Connect With Me
 
-- **GitHub:** [@GOKU-999](https://github.com/GOKU-999)
+- **GitHub:** [GOKU-999](https://github.com/GOKU-999)
+- **LinkedIn:** Add your LinkedIn profile
+- **Portfolio:** Add your portfolio website
 
 ---
 
 <div align="center">
 
-### ✨ Learn • Explore • Create • Grow
+### ✨ Explore • Experiment • Learn • Grow
 
-*Every project is a new opportunity to learn something.*
+*Every project is a step forward.*
 
 **Thanks for visiting my profile!** ⭐
 
