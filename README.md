@@ -1,10 +1,10 @@
-<!-- GOKU-999 | Animated GitHub Profile README -->
+<!-- GOKU-999 | GitHub Profile README -->
 
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111B3C,100:512DA8&height=220&section=header&text=GOKU-999&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=WELCOME%20TO%20MY%20GITHUB%20PROFILE&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+GOKU-999+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+Technology+%26+Innovation;Learn.+Experiment.+Create.+Grow." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+GOKU-999+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+Technology+%26+Innovation;Learn.+Experiment.+Create.+Grow."/>
 
 <br/>
 
@@ -16,7 +16,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=ABOUT+ME;A+LITTLE+ABOUT+MYSELF" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=ABOUT+ME;A+LITTLE+ABOUT+MYSELF"/>
 
 </div>
 
@@ -26,7 +26,7 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Always+Curious;Always+Learning;Always+Moving+Forward" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=1000&color=8A2BE2&center=true&vCenter=true&width=650&lines=Always+Curious;Always+Learning;Always+Moving+Forward"/>
 
 </div>
 
@@ -42,7 +42,7 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=MY+PROJECTS;EXPLORE+MY+WORK;PROJECT+SHOWCASE" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=MY+PROJECTS;EXPLORE+MY+WORK;PROJECT+SHOWCASE"/>
 
 <p>Some of my repositories and personal projects.</p>
 
@@ -63,21 +63,27 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=GITHUB+STATISTICS;MY+ACTIVITY+OVERVIEW;CONTRIBUTIONS+%26+PROGRESS" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=GITHUB+STATISTICS;MY+GITHUB+OVERVIEW"/>
+
+<br/>
+
+<a href="https://github.com/GOKU-999">
+<img src="https://img.shields.io/github/followers/GOKU-999?style=for-the-badge&logo=github&label=Followers&color=512DA8"/>
+</a>
+
+<a href="https://github.com/GOKU-999?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-00D9FF?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://github.com/GOKU-999">
+<img src="https://img.shields.io/github/stars/GOKU-999?style=for-the-badge&logo=github&label=Total%20Stars&color=8A2BE2"/>
+</a>
 
 <br/><br/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=GOKU-999&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&icon_color=8A2BE2&text_color=C9D1D9"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GOKU-999&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00D9FF&text_color=C9D1D9"/>
-
-<br/><br/>
-
-<img width="85%" src="https://streak-stats.demolab.com?user=GOKU-999&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=8A2BE2&currStreakLabel=00D9FF"/>
-
-<br/><br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=GOKU-999&bg_color=050816&color=00D9FF&line=8A2BE2&point=FFFFFF&area=true&hide_border=true"/>
+<a href="https://github.com/GOKU-999">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=GOKU-999&theme=github_dark" width="95%"/>
+</a>
 
 </div>
 
@@ -85,7 +91,7 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=LET'S+CONNECT;FIND+ME+ONLINE;STAY+CONNECTED" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=23&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=LET'S+CONNECT;FIND+ME+ONLINE;STAY+CONNECTED"/>
 
 <br/><br/>
 
@@ -101,15 +107,13 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 <img src="https://img.shields.io/badge/Portfolio-Visit-512DA8?style=for-the-badge&logo=googlechrome&logoColor=white"/>
 </a>
 
-<br/><br/>
-
 </div>
 
 ---
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Explore+%E2%80%A2+Experiment+%E2%80%A2+Learn+%E2%80%A2+Grow;Every+Project+Is+A+Step+Forward;Thanks+For+Visiting+My+Profile!+%E2%AD%90" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Explore+%E2%80%A2+Experiment+%E2%80%A2+Learn+%E2%80%A2+Grow;Every+Project+Is+A+Step+Forward;Thanks+For+Visiting+My+Profile!+%E2%AD%90"/>
 
 <br/><br/>
 
