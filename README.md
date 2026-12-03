@@ -50,8 +50,6 @@ Here are some of my repositories:
 ## 🌐 Connect With Me
 
 - **GitHub:** [GOKU-999](https://github.com/GOKU-999)
-- **LinkedIn:** Add your LinkedIn profile
-- **Portfolio:** Add your portfolio website
 
 ---
 
