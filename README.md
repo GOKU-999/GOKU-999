@@ -44,16 +44,34 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 </div>
 
-| Project | Repository |
-|:---|:---:|
-| 📁 DOCX | [Explore](https://github.com/GOKU-999/DOCX) |
-| 🤖 AI-NIDS | [Explore](https://github.com/GOKU-999/AI-NIDS) |
-| 💻 C-WORLD-OF-PRATIK | [Explore](https://github.com/GOKU-999/C-WORLD-OF-PRATIK) |
-| 📚 FLOW-OF-PYTHON-BY-PRATIK | [Explore](https://github.com/GOKU-999/FLOW-OF-PYTHON-BY-PRATIK) |
+| Project                       |                             Repository                            |
+| :---------------------------- | :---------------------------------------------------------------: |
+| 📁 DOCX                       |            [Explore](https://github.com/GOKU-999/DOCX)            |
+| 🤖 AI-NIDS                    |           [Explore](https://github.com/GOKU-999/AI-NIDS)          |
+| 💻 C-WORLD-OF-PRATIK          |      [Explore](https://github.com/GOKU-999/C-WORLD-OF-PRATIK)     |
+| 📚 FLOW-OF-PYTHON-BY-PRATIK   |  [Explore](https://github.com/GOKU-999/FLOW-OF-PYTHON-BY-PRATIK)  |
 | 🏥 Hospital-Management-System | [Explore](https://github.com/GOKU-999/Hospital-Management-System) |
-| 📱 ig-reel-tracker-goku | [Explore](https://github.com/GOKU-999/ig-reel-tracker-goku) |
-| 🤖 DOCUBOT-BY-PRATIK | [Explore](https://github.com/GOKU-999/DOCUBOT-BY-PRATIK) |
-| 💬 group-chat | [Explore](https://github.com/GOKU-999/group-chat) |
+| 📱 ig-reel-tracker-goku       |    [Explore](https://github.com/GOKU-999/ig-reel-tracker-goku)    |
+| 🤖 DOCUBOT-BY-PRATIK          |      [Explore](https://github.com/GOKU-999/DOCUBOT-BY-PRATIK)     |
+| 💬 group-chat                 |         [Explore](https://github.com/GOKU-999/group-chat)         |
+
+---
+
+<!-- GITHUB STATISTICS -->
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111B3C,100:512DA8&height=110&section=header&text=GITHUB%20STATISTICS&fontSize=25&fontColor=00D9FF&fontAlignY=60" width="100%"/>
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=GOKU-999&theme=tokyonight&hide_border=true&background=050816&ring=00D9FF&fire=8A2BE2&currStreakLabel=00D9FF" width="85%"/>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:512DA8,50:111B3C,100:050816&height=70&section=footer" width="100%"/>
+
+</div>
 
 ---
 
@@ -63,9 +81,7 @@ I enjoy working on projects, experimenting with different concepts, and continuo
 
 <br/><br/>
 
-<a href="https://github.com/GOKU-999">
-<img src="https://img.shields.io/badge/GitHub-GOKU--999-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+<a href="https://github.com/GOKU-999"> <img src="https://img.shields.io/badge/GitHub-GOKU--999-181717?style=for-the-badge&logo=github&logoColor=white"/> </a>
 
 <a href="mailto:YOUR_EMAIL_ADDRESS">
 <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
