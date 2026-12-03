@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,50:111B3C,100:512DA8&height=220&section=header&text=GOKU-999&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=WELCOME%20TO%20MY%20GITHUB%20PROFILE&descSize=15&descAlignY=58&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+GOKU-999+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+Technology+%26+Innovation;Learn.+Experiment.+Create.+Grow."/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+GOKU+%F0%9F%91%8B;Computer+Science+%26+Engineering+Student;Exploring+Technology+%26+Innovation;Learn.+Experiment.+Create.+Grow."/>
 
 </div>
 
