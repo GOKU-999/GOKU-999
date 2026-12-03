@@ -26,15 +26,17 @@ Feel free to explore my repositories and follow my journey.
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GOKU-999&show_icons=true&theme=tokyonight&hide_border=true" />
+<img src="./profile/stats.svg" height="165" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=GOKU-999&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="./profile/top-langs.svg" height="165" />
 
 </div>
+
 
 ---
 
